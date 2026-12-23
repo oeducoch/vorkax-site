@@ -32,7 +32,7 @@ SAIDA = os.path.join(RAIZ, "data", "mercado")
 SERIES = os.path.join(SAIDA, "series")
 CONAB_URL = "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt"
 RSS = [("Canal Rural", "https://www.canalrural.com.br/feed/")]
-UA = {"User-Agent": "Mozilla/5.0 (compatible; VorkaxMercado/1.0; +https://vorkax.plexiweb.app)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; VorkaxMercado/1.0; +https://vorkax.com)"}
 CONAB_INTERVALO = timedelta(hours=6)  # a CONAB publica 1 vez por semana; não precisa baixar 14 MB a cada 15 min
 
 # produto CONAB -> (nome na tela, grupo). Só entram os itens desta lista.
